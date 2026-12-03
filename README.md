@@ -3,6 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:512BD4&height=240&section=header&text=Giovanni%20Balestri%20Cintra&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Desenvolvimento%20de%20Sistemas%20•%20Back-end%20•%20C%23%20%7C%20.NET%20%7C%20SQL&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
 
 ### 💻 Técnico em Desenvolvimento de Sistemas — Senac
+### 🎓 Ciência da Computação — Universidade Cruzeiro do Sul
 
 Estudante de tecnologia com interesse em desenvolvimento de software, programação e banco de dados.
 
@@ -10,6 +11,7 @@ Estudante de tecnologia com interesse em desenvolvimento de software, programaç
 
 [![GitHub](https://img.shields.io/badge/GitHub-GiovanniBalestriCintra-181717?style=for-the-badge&logo=github)](https://github.com/GiovanniBalestriCintra)
 [![Senac](https://img.shields.io/badge/Senac-Desenvolvimento_de_Sistemas-004A8D?style=for-the-badge)](https://www.sp.senac.br/)
+[![Cruzeiro do Sul](https://img.shields.io/badge/Cruzeiro_do_Sul-Ci%C3%AAncia_da_Computa%C3%A7%C3%A3o-00A859?style=for-the-badge)](https://www.cruzeirodosul.edu.br/)
 
 </div>
 
@@ -17,9 +19,10 @@ Estudante de tecnologia com interesse em desenvolvimento de software, programaç
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante do curso **Técnico em Desenvolvimento de Sistemas** no Senac, buscando aprimorar minhas habilidades em programação e ampliar meus conhecimentos na área de tecnologia.
+Sou estudante do curso **Técnico em Desenvolvimento de Sistemas** no Senac e **graduando em Ciência da Computação** na Universidade Cruzeiro do Sul, buscando aprimorar minhas habilidades em programação e ampliar meus conhecimentos na área de tecnologia.
 
 - 🎓 Técnico em Desenvolvimento de Sistemas — Senac
+- 🎓 Ciência da Computação — Universidade Cruzeiro do Sul
 - 💻 Interesse em desenvolvimento **back-end**
 - 🖥️ Experiência com aplicações desktop utilizando Windows Forms
 - 🗄️ Estudando banco de dados e linguagem SQL
@@ -31,7 +34,7 @@ Sou estudante do curso **Técnico em Desenvolvimento de Sistemas** no Senac, bus
 
 - 📚 Aprofundando C#, .NET e Windows Forms com aplicações desktop
 - 🗄️ Praticando modelagem de dados e integração com banco de dados
-- 🧱 Aplicando Programação Orientada a Objetos nos projetos da faculdade
+- 🧱 Aplicando Programação Orientada a Objetos nos projetos do curso e da faculdade
 
 ---
 
