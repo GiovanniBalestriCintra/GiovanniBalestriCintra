@@ -77,20 +77,20 @@ Sou estudante do curso **Técnico em Desenvolvimento de Sistemas** no Senac e **
 </tr>
 
 <tr>
-<td>📦 <a href="https://github.com/GiovanniBalestriCintra/lab_CadastroDeProdutos">lab_CadastroDeProdutos</a></td>
+<td> <a href="https://github.com/GiovanniBalestriCintra/tds.TotemAutoatendimento">tds.TotemAutoatendimento</a></td>
+<td>Totem de autoatendimento para lanchonete com carrinho de compras e pedidos salvos no banco de dados</td>
+<td>C# · Windows Forms · MySQL</td>
+</tr>
+
+<tr>
+<td> <a href="https://github.com/GiovanniBalestriCintra/lab_CadastroDeProdutos">lab_CadastroDeProdutos</a></td>
 <td>Sistema de cadastro e gerenciamento de produtos</td>
 <td>C# · Windows Forms</td>
 </tr>
 
 <tr>
-<td>🏦 <a href="https://github.com/GiovanniBalestriCintra/SistemaBancarioOO-Senac">SistemaBancarioOO-Senac</a></td>
+<td> <a href="https://github.com/GiovanniBalestriCintra/SistemaBancarioOO-Senac">SistemaBancarioOO-Senac</a></td>
 <td>Sistema bancário aplicando Orientação a Objetos</td>
-<td>C#</td>
-</tr>
-
-<tr>
-<td>🥖 <a href="https://github.com/GiovanniBalestriCintra/tds02_padaria">tds02_padaria</a></td>
-<td>Aplicação desktop com integração a banco de dados</td>
 <td>C#</td>
 </tr>
 
